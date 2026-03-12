@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Underwater Garbage Detection</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>🌊 Underwater Garbage Detection Using YOLOv8</h1>
+<p>Real-Time Marine Trash Identification System</p>
+</header>
+
+<section class="about">
+<h2>About the Project</h2>
+<p>
+Marine pollution is a major environmental problem. 
+This project uses the YOLOv8 deep learning model to detect underwater garbage 
+such as plastic bottles, bags, metal waste, and nets in real time.
+</p>
+</section>
+
+<section class="upload">
+<h2>Upload Image for Detection</h2>
+
+<input type="file" id="imageUpload">
+
+<button onclick="detectGarbage()">Detect Garbage</button>
+
+<br><br>
+
+<img id="preview" width="400">
+
+</section>
+
+<section class="results">
+<h2>Detection Result</h2>
+<p id="output">Result will appear here</p>
+</section>
+
+<footer>
+<p>Developed by Apollo University CSE Students</p>
+<p>P. Sandeep Kumar | Charitha | Manideep | Srinadh</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
